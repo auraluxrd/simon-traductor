@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Simón Traductor de Voz Español – Inglés</title>
+<meta name="theme-color" content="#0b1b3a">
+<meta name="description" content="Traductor de voz Español ⇄ Inglés">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-32.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header>
+    <img src="icons/logo.png" alt="Logo Simón Traductor" class="logo" width="48" height="48">
+    <div>
+      <h1>TRADUCTOR DE VOZ</h1>
+      <p class="sub">Simón · Español ⇄ Inglés</p>
+    </div>
+  </header>
+
+  <div id="status" class="status idle" role="status" aria-live="polite">
+    <span class="dot"></span><span id="statusText">Listo. Toca un botón para hablar.</span>
+  </div>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <section class="btns">
+    <button id="btnEn" class="big en" type="button">
+      <span class="flags">🇺🇸 → 🇪🇸</span>
+      <span class="t1">English → Español</span>
+      <span class="t2">Habla la otra persona en inglés</span>
+    </button>
+    <button id="btnEs" class="big es" type="button">
+      <span class="flags">🇪🇸 → 🇺🇸</span>
+      <span class="t1">Español → English</span>
+      <span class="t2">Hablo yo en español</span>
+    </button>
+  </section>
+
+  <section class="card">
+    <h2 id="origLabel">Texto original</h2>
+    <p id="orig" class="txt placeholder">Aquí aparecerá lo que se dijo…</p>
+  </section>
+  <section class="card trans">
+    <h2 id="transLabel">Traducción</h2>
+    <p id="trans" class="txt placeholder">Aquí aparecerá la traducción…</p>
+  </section>
+
+  <section class="actions">
+    <button id="btnRepeat" type="button" class="sec" disabled>🔊 Repetir audio</button>
+    <button id="btnClear" type="button" class="sec danger">🗑 Borrar</button>
+  </section>
+
+  <section id="historyWrap" class="history" hidden>
+    <h2>Conversación</h2>
+    <ul id="history"></ul>
+  </section>
+
+  <p class="hint">Usa Chrome en Android. Instálala desde el menú ⋮ → «Instalar aplicación».</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
